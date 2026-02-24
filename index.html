@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Result</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #1a237e;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+
+    .info {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+
+    .info p {
+      margin: 5px 0;
+      font-weight: 600;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      font-size: 14px;
+    }
+
+    table th, table td {
+      border: 1px solid #ddd;
+      padding: 8px;
+      text-align: center;
+    }
+
+    table th {
+      background: #1a237e;
+      color: white;
+    }
+
+    .gpa {
+      margin-top: 15px;
+      font-size: 18px;
+      font-weight: bold;
+      text-align: right;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 20px;
+      background: #1a237e;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      text-align: center;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #3949ab;
+    }
+
+    .btn-center {
+      text-align: center;
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 600px) {
+
+      table {
+        font-size: 12px;
+      }
+
+      .gpa {
+        text-align: center;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Sandip University Result</h1>
+
+    <!-- Student Info -->
+    <div class="card">
+
+      <div class="info">
+        <p>PRN: 250110021045</p>
+        <p>Name: Tapasya Kalidas Patel</p>
+        <p>Degree: B.Pharm</p>
+        <p>Exam: ESE DEC-2025</p>
+        <p>Semester: 1</p>
+      </div>
+
+    </div>
+
+
+    <!-- Result Table -->
+    <div class="card">
+
+      <h3>Subject Wise Result</h3>
+
+      <table>
+
+        <tr>
+          <th>Code</th>
+          <th>Subject</th>
+          <th>Type</th>
+          <th>Credits</th>
+          <th>Grade</th>
+          <th>Result</th>
+        </tr>
+
+        <tr>
+          <td>17YBH101</td>
+          <td>Human Anatomy & Physiology I</td>
+          <td>TH</td>
+          <td>4</td>
+          <td>B</td>
+          <td>Good</td>
+        </tr>
+
+        <tr>
+          <td>17YBH102</td>
+          <td>Pharmaceutical Analysis I</td>
+          <td>TH</td>
+          <td>4</td>
+          <td>B</td>
+          <td>Good</td>
+        </tr>
+
+        <tr>
+          <td>17YBH103</td>
+          <td>Pharmaceutics I</td>
+          <td>TH</td>
+          <td>4</td>
+          <td>A</td>
+          <td>Excellent</td>
+        </tr>
+
+        <tr>
+          <td>17YBH104</td>
+          <td>Inorganic Chemistry</td>
+          <td>TH</td>
+          <td>4</td>
+          <td>B</td>
+          <td>Good</td>
+        </tr>
+
+        <tr>
+          <td>17YBH105</td>
+          <td>Communication Skills</td>
+          <td>TH</td>
+          <td>2</td>
+          <td>A</td>
+          <td>Excellent</td>
+        </tr>
+
+        <tr>
+          <td>17YBH107</td>
+          <td>Remedial Mathematics</td>
+          <td>TH</td>
+          <td>2</td>
+          <td>O</td>
+          <td>Outstanding</td>
+        </tr>
+
+        <tr>
+          <td>17YBH111</td>
+          <td>Human Anatomy & Physiology I</td>
+          <td>PR</td>
+          <td>2</td>
+          <td>A</td>
+          <td>Excellent</td>
+        </tr>
+
+        <tr>
+          <td>17YBH112</td>
+          <td>Pharmaceutical Analysis I</td>
+          <td>PR</td>
+          <td>2</td>
+          <td>A</td>
+          <td>Excellent</td>
+        </tr>
+
+        <tr>
+          <td>17YBH113</td>
+          <td>Pharmaceutics I</td>
+          <td>PR</td>
+          <td>2</td>
+          <td>O</td>
+          <td>Outstanding</td>
+        </tr>
+
+        <tr>
+          <td>17YBH114</td>
+          <td>Inorganic Chemistry</td>
+          <td>PR</td>
+          <td>2</td>
+          <td>C</td>
+          <td>Fair</td>
+        </tr>
+
+        <tr>
+          <td>17YBH115</td>
+          <td>Communication Skills</td>
+          <td>PR</td>
+          <td>1</td>
+          <td>O</td>
+          <td>Outstanding</td>
+        </tr>
+
+      </table>
+
+      <div class="gpa">
+        GPA: 8.62
+      </div>
+
+    </div>
+
+
+    <!-- Download Button -->
+    <div class="btn-center">
+
+      <a class="btn" href="250110021045_Result.pdf" download>
+        ⬇ Download Result PDF
+      </a>
+
+    </div>
+
+
+  </div>
+
+</body>
+</html>
